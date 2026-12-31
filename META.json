@@ -4,7 +4,7 @@
       "Max Maischein <corion@cpan.org>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "ExtUtils::MakeMaker version 7.70, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "ExtUtils::MakeMaker version 7.78, CPAN::Meta::Converter version 2.150010",
    "license" : [
       "perl_5"
    ],
@@ -43,6 +43,7 @@
             "Moo" : "2",
             "Net::CalDAVTalk" : "0.10",
             "POSIX" : "0",
+            "Text::JSCalendar" : "0.13",
             "URI::Escape" : "0",
             "URI::URL" : "0",
             "perl" : "5.014"
